@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "organizer",
+      "password": "pass",
+      "role": "ORGANIZER",
+      "email": "organizer@eventgates.test",
+      "displayName": "Nora Organizer"
+    },
+    {
+      "id": "u2",
+      "username": "participant",
+      "password": "pass",
+      "role": "PARTICIPANT",
+      "email": "participant@eventgates.test",
+      "displayName": "Pat Participant"
+    },
+    {
+      "id": "u3",
+      "username": "bouncer",
+      "password": "pass",
+      "role": "BOUNCER",
+      "email": "bouncer@eventgates.test",
+      "displayName": "Ben Bouncer"
+    },
+    {
+      "id": "u4",
+      "username": "nat",
+      "password": "pass",
+      "role": "PARTICIPANT",
+      "email": "nat@gmail.com",
+      "displayName": "Nati"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "title": "Spring Music Fest",
+      "description": "Annual spring music festival with live bands",
+      "date": "2026-06-15",
+      "location": "Main Auditorium",
+      "ticketPrice": 25,
+      "organizerId": "u1",
+      "updatedAt": 1780658744460,
+      "deleted": false
+    },
+    {
+      "id": "e2",
+      "title": "Art Gallery Night",
+      "description": "Student art exhibition and networking",
+      "date": "2026-06-20",
+      "location": "Arts Building",
+      "ticketPrice": 10,
+      "organizerId": "u1",
+      "updatedAt": 1780658744460,
+      "deleted": false
+    },
+    {
+      "id": "e3",
+      "title": "Tech Hackathon",
+      "description": "24-hour coding competition",
+      "date": "2026-07-01",
+      "location": "CS Building",
+      "ticketPrice": 0,
+      "organizerId": "u1",
+      "updatedAt": 1780658744460,
+      "deleted": false
+    },
+    {
+      "id": "e4",
+      "title": "Movie Night Under the Stars",
+      "description": "Outdoor movie screening",
+      "date": "2026-07-10",
+      "location": "Campus Lawn",
+      "ticketPrice": 5,
+      "organizerId": "u1",
+      "updatedAt": 1780658744460,
+      "deleted": false
+    }
+  ],
+  "registrations": [
+    {
+      "id": "r1",
+      "eventId": "e1",
+      "participantId": "u2",
+      "checkedIn": false,
+      "registeredAt": 1780658744460,
+      "updatedAt": 1780658744460,
+      "deleted": false
+    }
+  ],
+  "tokens": {
+    "9e4072e0-a3b5-433a-b3df-2b0482e7b82e": "u4"
+  },
+  "bouncerAssignments": [
+    {
+      "eventId": "e1",
+      "bouncerId": "u3"
+    }
+  ],
+  "nextIds": {
+    "user": 5,
+    "event": 5,
+    "registration": 2
+  }
+}
