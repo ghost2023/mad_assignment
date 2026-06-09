@@ -1,5 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Modern warm palette -->
+    <color name="background">#FAFAF8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#F4F4F2</color>
+    <color name="foreground">#1A1C1E</color>
+
+    <color name="primary">#2D5FDA</color>
+    <color name="primary_hover">#2450B8</color>
+    <color name="primary_foreground">#FFFFFF</color>
+
+    <color name="secondary">#EEF1F6</color>
+    <color name="secondary_foreground">#1A1C1E</color>
+
+    <color name="muted">#F0F0ED</color>
+    <color name="muted_foreground">#6B7280</color>
+
+    <color name="accent">#E8EFFC</color>
+    <color name="accent_foreground">#2D5FDA</color>
+
+    <color name="success">#16A34A</color>
+    <color name="success_container">#ECFDF5</color>
+    <color name="success_foreground">#16A34A</color>
+
+    <color name="warning">#D97706</color>
+    <color name="warning_container">#FFFBEB</color>
+    <color name="warning_foreground">#D97706</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="danger_container">#FEF2F2</color>
+    <color name="danger_foreground">#DC2626</color>
+
+    <color name="border">#E5E7EB</color>
+    <color name="input">#D1D5DB</color>
+    <color name="ring">#2D5FDA</color>
+
+    <!-- Card variants -->
+    <color name="card_header_start">#2D5FDA</color>
+    <color name="card_header_end">#5B8DEF</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#2D5FDA</color>
+    <color name="gradient_end">#6C8EF2</color>
+
+    <!-- Basic -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>

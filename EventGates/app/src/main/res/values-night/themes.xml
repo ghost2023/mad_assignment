@@ -1,6 +1,25 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <style name="Theme.EventGates" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/white</item>
-        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/primary_foreground</item>
+        <item name="colorPrimaryContainer">@color/accent</item>
+        <item name="colorOnPrimaryContainer">@color/accent_foreground</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/secondary_foreground</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/foreground</item>
+        <item name="colorSurfaceVariant">@color/surface_soft</item>
+        <item name="colorOnSurfaceVariant">@color/muted_foreground</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.EventGates.HeadlineMedium</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.EventGates.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.EventGates.TitleMedium</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.EventGates.BodyMedium</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.EventGates.LabelLarge</item>
     </style>
 </resources>

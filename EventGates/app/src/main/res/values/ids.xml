@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_explore" type="id" />
+    <item name="nav_passes" type="id" />
+    <item name="nav_events" type="id" />
+    <item name="nav_team" type="id" />
+    <item name="nav_door" type="id" />
+    <item name="nav_schedule" type="id" />
+    <item name="nav_profile" type="id" />
+</resources>
